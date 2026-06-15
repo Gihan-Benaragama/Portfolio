@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gihan Benaragama — CV</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --accent: #1a56db;
+      --text: #111827;
+      --muted: #4b5563;
+      --light: #6b7280;
+      --rule: #e5e7eb;
+      --tag-bg: #f3f4f6;
+      --tag-border: #d1d5db;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: 9.5pt;
+      line-height: 1.55;
+      color: var(--text);
+      background: #fff;
+      padding: 0;
+      margin: 0;
+    }
+
+    .page {
+      max-width: 210mm;
+      margin: 0 auto;
+      padding: 14mm 16mm 14mm 16mm;
+    }
+
+    /* ── Header ─────────────────────────────────── */
+    .header { margin-bottom: 10px; }
+
+    .header-name {
+      font-size: 22pt;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.5px;
+      line-height: 1.1;
+    }
+
+    .header-title {
+      font-size: 10.5pt;
+      font-weight: 500;
+      color: var(--accent);
+      margin-top: 2px;
+      margin-bottom: 6px;
+    }
+
+    .header-contacts {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2px 14px;
+      font-size: 8pt;
+      color: var(--muted);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .header-contacts span {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .header-contacts a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    /* ── Divider ─────────────────────────────────── */
+    hr.rule {
+      border: none;
+      border-top: 1.5px solid var(--accent);
+      margin: 8px 0;
+    }
+
+    hr.rule-light {
+      border: none;
+      border-top: 1px solid var(--rule);
+      margin: 7px 0;
+    }
+
+    /* ── Section Header ──────────────────────────── */
+    .section { margin-bottom: 9px; }
+
+    .section-title {
+      font-size: 8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 5px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* ── Summary ─────────────────────────────────── */
+    .summary {
+      font-size: 9pt;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    /* ── Skills grid ─────────────────────────────── */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3px 20px;
+    }
+
+    .skill-row {
+      display: flex;
+      gap: 5px;
+      font-size: 8.5pt;
+    }
+
+    .skill-key {
+      font-weight: 600;
+      color: var(--text);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .skill-val {
+      color: var(--muted);
+    }
+
+    /* ── Project / Entry ─────────────────────────── */
+    .entry {
+      margin-bottom: 9px;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .entry-title {
+      font-weight: 700;
+      font-size: 9.5pt;
+      color: var(--text);
+    }
+
+    .entry-date {
+      font-size: 8pt;
+      color: var(--light);
+      white-space: nowrap;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .entry-meta {
+      font-size: 8pt;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 3px;
+    }
+
+    .entry-bullets {
+      list-style: none;
+      padding: 0;
+      margin: 3px 0 0 0;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .entry-bullets li {
+      font-size: 8.5pt;
+      color: var(--muted);
+      padding-left: 12px;
+      position: relative;
+      line-height: 1.5;
+    }
+
+    .entry-bullets li::before {
+      content: '▸';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 7pt;
+      top: 1px;
+    }
+
+    /* ── Education / Timeline entry ──────────────── */
+    .edu-entry {
+      margin-bottom: 6px;
+    }
+
+    .edu-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .edu-degree {
+      font-weight: 700;
+      font-size: 9pt;
+      color: var(--text);
+    }
+
+    .edu-year {
+      font-size: 8pt;
+      color: var(--light);
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .edu-org {
+      font-size: 8.5pt;
+      color: var(--muted);
+    }
+
+    .edu-detail {
+      font-size: 8pt;
+      color: var(--light);
+      font-style: italic;
+    }
+
+    /* ── Certifications ──────────────────────────── */
+    .cert-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.5pt;
+      margin-bottom: 3px;
+    }
+
+    .cert-name { color: var(--muted); }
+    .cert-issuer { font-weight: 600; color: var(--text); }
+    .cert-year { color: var(--light); font-family: 'JetBrains Mono', monospace; font-size: 8pt; }
+
+    /* ── Reference card ──────────────────────────── */
+    .ref-block {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .ref-name { font-weight: 700; font-size: 9pt; }
+    .ref-info { font-size: 8pt; color: var(--muted); }
+
+    /* ── Print ───────────────────────────────────── */
+    @media print {
+      body { background: white; }
+      .page { padding: 12mm 15mm; max-width: 100%; }
+      a { color: inherit !important; text-decoration: none !important; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ═══ HEADER ═══════════════════════════════════ -->
+  <header class="header">
+    <div class="header-name">GIHAN BENARAGAMA</div>
+    <div class="header-title">Software Engineering Undergraduate &nbsp;|&nbsp; Full Stack Developer</div>
+    <div class="header-contacts">
+      <span>📞 +94 76 074 8642</span>
+      <span>✉ <a href="mailto:gihanbenaragama@gmail.com">gihanbenaragama@gmail.com</a></span>
+      <span>🔗 <a href="https://linkedin.com/in/gihan-benaragama" target="_blank">linkedin.com/in/gihan-benaragama</a></span>
+      <span>🐙 <a href="https://github.com/Gihan-Benaragama" target="_blank">github.com/Gihan-Benaragama</a></span>
+      <span>📝 <a href="https://dev.to/gihan_benaragama" target="_blank">dev.to/gihan_benaragama</a></span>
+      <span>🌐 <a href="https://portfolio-7ifm4j0vr-gihan1.vercel.app" target="_blank">portfolio-7ifm4j0vr-gihan1.vercel.app</a></span>
+      <span>📍 Eheliyagoda, Ratnapura, Sri Lanka</span>
+    </div>
+  </header>
+
+  <hr class="rule">
+
+  <!-- ═══ PROFESSIONAL SUMMARY ══════════════════ -->
+  <section class="section">
+    <div class="section-title">Professional Summary</div>
+    <p class="summary">
+      Software Engineering undergraduate at SLIIT (2023–Present) with a proven track record of shipping 10+ production-grade web applications using React and Node.js. Proficient in OOP, data structures, algorithms, RESTful API design, JWT/OAuth 2.0 authentication, microservices, CI/CD pipelines, and E2E testing with Playwright and Selenium WebDriver. Recognized for problem-solving, communication, and teamwork in collaborative group projects. Seeking a software engineering internship.
+    </p>
+  </section>
+
+  <hr class="rule-light">
+
+  <!-- ═══ TECHNICAL SKILLS ═══════════════════════ -->
+  <section class="section">
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-grid">
+      <div class="skill-row"><span class="skill-key">Languages:</span><span class="skill-val">JavaScript (ES6+), Python, Java, PHP, C/C++, R, Kotlin</span></div>
+      <div class="skill-row"><span class="skill-key">Frontend:</span><span class="skill-val">React.js, HTML5, CSS3, Tailwind CSS, Vite, Framer Motion, Recharts</span></div>
+      <div class="skill-row"><span class="skill-key">Backend:</span><span class="skill-val">Node.js, Express.js, REST API Design, Microservices, MVC Architecture</span></div>
+      <div class="skill-row"><span class="skill-key">Auth & DB:</span><span class="skill-val">JWT, Google OAuth 2.0, RBAC, bcrypt, MongoDB, Mongoose ODM, MySQL</span></div>
+      <div class="skill-row"><span class="skill-key">DevOps & QA:</span><span class="skill-val">Git, GitHub Actions, Vercel, Render, CI/CD, Docker, Playwright (TS), Selenium WebDriver, TDD</span></div>
+      <div class="skill-row"><span class="skill-key">Tools:</span><span class="skill-val">VS Code, Postman, IntelliJ IDEA, Maven, Eclipse, RStudio, Cisco Packet Tracer</span></div>
+      <div class="skill-row"><span class="skill-key">Methodologies:</span><span class="skill-val">Agile/Scrum, OOP, Data Structures & Algorithms, API-First Development, Code Review</span></div>
+      <div class="skill-row"><span class="skill-key">Soft Skills:</span><span class="skill-val">Problem Solving, Teamwork, Communication, Time Management, Adaptability</span></div>
+    </div>
+  </section>
+
+  <hr class="rule-light">
+
+  <!-- ═══ ACADEMIC PROJECTS ════════════════════ -->
+  <section class="section">
+    <div class="section-title">Academic Projects</div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">SkyCast — Cinematic Weather Platform</span>
+        <span class="entry-date">May 2026 – Jun 2026</span>
+      </div>
+      <div class="entry-meta">Individual &nbsp;|&nbsp; React, Vite, HTML5 Canvas, Recharts, OpenWeatherMap REST API, Axios, Vercel</div>
+      <ul class="entry-bullets">
+        <li>Engineered a custom HTML5 Canvas rendering engine delivering physics-based rain, volumetric clouds, and branching lightning at a sustained 60 fps with no animation libraries</li>
+        <li>Retrieved live conditions, 5-day forecasts, and AQI for 10+ cities via Promise.all parallel requests to the OpenWeatherMap REST API and deployed to Vercel with automatic CI/CD on every GitHub push</li>
+        <li>Authored a useWeatherForDate hook unifying live, forecast, and historical data; configured a state machine to switch 5+ background animations based on real weather conditions</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Online Fitness Store — E-Commerce Platform</span>
+        <span class="entry-date">Feb 2026 – Mar 2026</span>
+      </div>
+      <div class="entry-meta">Individual &nbsp;|&nbsp; MongoDB, Express.js, React, Node.js, JWT, Vercel</div>
+      <ul class="entry-bullets">
+        <li>Launched an e-commerce platform with 50+ products, 8 RESTful API endpoints, and a full JWT-secured checkout workflow, recording zero critical bugs at launch</li>
+        <li>Enforced Role-Based Access Control (RBAC) on all admin routes; unauthorized requests were rejected with HTTP 401 before reaching any controller logic</li>
+        <li>Tested layouts across 4 viewport breakpoints (320 px, 768 px, 1024 px, 1440 px) and achieved consistent rendering across mobile, tablet, and desktop screens</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Computer Equipment Online Shop</span>
+        <span class="entry-date">Jan 2026 – Feb 2026</span>
+      </div>
+      <div class="entry-meta">Individual &nbsp;|&nbsp; MongoDB, Express.js, React, Node.js, JWT, Vercel</div>
+      <ul class="entry-bullets">
+        <li>Delivered a complete e-commerce application — product catalog, cart management, order history, and JWT session handling — from first commit to production within 6 weeks</li>
+        <li>Configured a Vercel CI/CD pipeline that automated build-and-deploy on each GitHub merge, cutting the average release cycle to under 2 minutes</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Expenses Tracker — Financial Dashboard</span>
+        <span class="entry-date">Mar 2026 – Apr 2026</span>
+      </div>
+      <div class="entry-meta">Individual &nbsp;|&nbsp; React, Node.js, Express.js, MongoDB, Google OAuth 2.0, JWT, Recharts, Render</div>
+      <ul class="entry-bullets">
+        <li>Integrated Google OAuth 2.0 and JWT for stateless, password-free authentication, eliminating server-side credential-storage risk entirely</li>
+        <li>Abstracted all CRUD, filtering, and aggregation logic into a useExpenses custom hook, reducing component complexity by ~40% and enabling isolated unit testing</li>
+        <li>Produced 6 interactive Recharts panels (area, line, bar, pie) served by a REST API on Render using Express, MongoDB, and Mongoose in a strict 3-layer MVC architecture</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">CareLink — Healthcare Platform</span>
+        <span class="entry-date">Dec 2025 – Dec 2026</span>
+      </div>
+      <div class="entry-meta">Group Project (4 members) &nbsp;|&nbsp; Node.js, Express.js, React, MongoDB, JWT, Microservices</div>
+      <ul class="entry-bullets">
+        <li>Architected a JWT authentication service with RBAC supporting Admin, Doctor, and Patient roles, delivering 10+ RESTful API endpoints across 3 loosely coupled microservices</li>
+        <li>Coordinated API contracts across services through shared Postman collections and weekly team reviews; the team completed all milestones within a 10-week sprint</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">Hospital Management System</span>
+        <span class="entry-date">Nov 2025 – Dec 2025</span>
+      </div>
+      <div class="entry-meta">Group Project (5 members) &nbsp;|&nbsp; React, Vite, Tailwind CSS, Node.js, Express.js, MongoDB, JWT</div>
+      <ul class="entry-bullets">
+        <li>Built an appointment-management module with full CRUD operations, real-time status updates, and server-side validation across 3 hospital departments; wired 5+ React views to typed REST API responses</li>
+        <li>Managed task assignments for a 5-member team using a shared Kanban board, applying OOP principles to keep all modules decoupled; shipped on schedule within 8 weeks</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="entry-title">AquaShield — Illegal Fishing Reporting App</span>
+        <span class="entry-date">Dec 2025 – Jan 2026</span>
+      </div>
+      <div class="entry-meta">Group Project (4 members) &nbsp;|&nbsp; Node.js, Express.js, MongoDB, React, Tailwind CSS</div>
+      <ul class="entry-bullets">
+        <li>Shipped a public reporting platform for illegal-fishing incidents, including a Species Management admin panel covering 20+ aquatic-species records with full CRUD and integrity validation</li>
+        <li>Collaborated with 3 teammates across frontend, backend, and database layers, coordinating through daily stand-ups and maintaining clear module boundaries to minimize integration conflicts</li>
+      </ul>
+    </div>
+  </section>
+
+  <hr class="rule-light">
+
+  <!-- ═══ EDUCATION ════════════════════════════ -->
+  <section class="section">
+    <div class="section-title">Education</div>
+
+    <div class="edu-entry">
+      <div class="edu-header">
+        <span class="edu-degree">B.Sc. (Hons) in Software Engineering</span>
+        <span class="edu-year">2023 – Present</span>
+      </div>
+      <div class="edu-org">Sri Lanka Institute of Information Technology (SLIIT)</div>
+      <div class="edu-detail">Core Modules: OOP, Data Structures &amp; Algorithms, DBMS, Software Engineering, Web Development, Computer Networks</div>
+    </div>
+
+    <div class="edu-entry">
+      <div class="edu-header">
+        <span class="edu-degree">Higher Diploma in Information Technology</span>
+        <span class="edu-year">2023</span>
+      </div>
+      <div class="edu-org">Sri Lanka Institute of Information Technology (SLIIT)</div>
+    </div>
+  </section>
+
+  <hr class="rule-light">
+
+  <!-- ═══ CERTIFICATIONS ═══════════════════════ -->
+  <section class="section">
+    <div class="section-title">Certifications</div>
+
+    <div class="cert-row">
+      <span><span class="cert-issuer">MERN Full Stack Development</span> — <span class="cert-name">Skyrek Institute</span></span>
+      <span class="cert-year">2026</span>
+    </div>
+    <div class="cert-row">
+      <span><span class="cert-issuer">Python Programming — Full Stack Developer Program</span> — <span class="cert-name">University of Moratuwa</span></span>
+      <span class="cert-year">2026</span>
+    </div>
+    <div class="cert-row">
+      <span><span class="cert-issuer">Web Design for Beginners</span> — <span class="cert-name">University of Moratuwa</span></span>
+      <span class="cert-year">2026</span>
+    </div>
+    <div class="cert-row">
+      <span><span class="cert-issuer">Diploma in English</span> — <span class="cert-name">E-soft Metro College</span></span>
+      <span class="cert-year">2024</span>
+    </div>
+  </section>
+
+  <hr class="rule-light">
+
+  <!-- ═══ EXTRACURRICULAR ══════════════════════ -->
+  <section class="section">
+    <div class="section-title">Extracurricular Activities</div>
+    <ul class="entry-bullets">
+      <li>Karate-Do Practitioner, Sri Lanka Karate-Do Federation (2015–Present), affiliated with WKF, AKF, and the National Olympic Committee; competed in the Ratnapura District Championship (Under-13 Kata); awarded Certificate of Merit, Sabaragamuwa Province Technical Skills Review</li>
+    </ul>
+  </section>
+
+  <hr class="rule-light">
+
+  <!-- ═══ REFERENCES ═══════════════════════════ -->
+  <section class="section">
+    <div class="section-title">References</div>
+    <div class="ref-block">
+      <div class="ref-name">Janaka Chathuranga</div>
+      <div class="ref-info">Assistant Planning Manager &nbsp;|&nbsp; Crystal Martin Sri Lanka &nbsp;|&nbsp; Phone: +94 76 744 0590</div>
+    </div>
+  </section>
+
+</div><!-- /page -->
+</body>
+</html>
