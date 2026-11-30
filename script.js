@@ -8,7 +8,39 @@ document.addEventListener('DOMContentLoaded', () => {
   initTyping();
   initScrollReveal();
   initContactForm();
+  initCounter();
 });
+
+/* ═══════════════════════════════════════════════════════════
+   LIVE INCREMENTING COUNTER (0+ to 50+)
+   ═══════════════════════════════════════════════════════════ */
+function initCounter() {
+  const counterEl = document.getElementById('stat-project-count');
+  if (!counterEl) return;
+
+  const target = parseInt(counterEl.getAttribute('data-target') || '50', 10);
+  const duration = 2000; // 2 seconds counting animation
+  const steps = 60;
+  const stepTime = duration / steps;
+  let current = 0;
+
+  // Delay counter start slightly to align with hero section reveal
+  setTimeout(() => {
+    const timer = setInterval(() => {
+      current += Math.ceil(target / steps);
+      if (current >= target) {
+        current = target;
+        counterEl.textContent = `${current}+`;
+        clearInterval(timer);
+        // Pulse effect on completion
+        counterEl.style.transform = 'scale(1.2)';
+        setTimeout(() => { counterEl.style.transform = 'scale(1)'; }, 300);
+      } else {
+        counterEl.textContent = `${current}+`;
+      }
+    }, stepTime);
+  }, 400);
+}
 
 /* ═══════════════════════════════════════════════════════════
    1. CUSTOM CURSOR

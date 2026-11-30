@@ -200,26 +200,105 @@ code {
    BUTTONS
    ═══════════════════════════════════════════════════════════ */
 .btn-primary {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background: var(--amber);
+  background: linear-gradient(135deg, #F5A623 0%, #D48806 100%);
+  background-size: 200% 200%;
+  background-position: 0% 50%;
   color: var(--ink);
   font-family: var(--font-display);
   font-size: 0.92rem;
   font-weight: 700;
-  padding: 0.8rem 1.8rem;
-  border-radius: 6px;
-  border: none;
+  padding: 0.85rem 2rem;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
   cursor: pointer;
-  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
   letter-spacing: -0.01em;
+  overflow: hidden;
+  z-index: 1;
+  box-shadow: 0 4px 15px rgba(245, 166, 35, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Shading overlay */
+.btn-primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg,
+      transparent 0%,
+      rgba(255, 255, 255, 0.45) 50%,
+      transparent 100%);
+  transform: skewX(-25deg);
+  transition: left 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 2;
+}
+
+/* Trailing Glowing Line Tracer */
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 10px;
+  padding: 2px;
+  background: conic-gradient(from var(--glow-angle, 0deg),
+      transparent 0%,
+      transparent 70%,
+      #FFF 88%,
+      #F5A623 94%,
+      transparent 100%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: 3;
+  opacity: 0.75;
+  animation: glowLineTrail 2.5s linear infinite;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
 }
 
 .btn-primary:hover {
-  background: #ffb833;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(245, 166, 35, 0.3);
+  background-position: 100% 50%;
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 32px rgba(245, 166, 35, 0.5),
+    0 0 20px rgba(255, 255, 255, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.btn-primary:hover::before {
+  left: 120%;
+}
+
+.btn-primary:hover::after {
+  opacity: 1;
+  animation-duration: 1.5s;
+}
+
+.btn-primary:active {
+  transform: translateY(-1px) scale(0.98);
+  box-shadow: 0 4px 15px rgba(245, 166, 35, 0.3), inset 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Property registration for smooth conic gradient rotation */
+@property --glow-angle {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes glowLineTrail {
+  0% {
+    --glow-angle: 0deg;
+  }
+
+  100% {
+    --glow-angle: 360deg;
+  }
 }
 
 .btn-ghost {
@@ -566,6 +645,8 @@ code {
   font-weight: 700;
   color: var(--amber);
   line-height: 1;
+  display: inline-block;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 .stat-label {
@@ -965,6 +1046,137 @@ code {
 
 .project-item:hover .project-img-frame img {
   transform: scale(1.04);
+}
+
+/* ═══════════════════════════════════════════════════════════
+   WORK EXPERIENCE SECTION
+   ═══════════════════════════════════════════════════════════ */
+.exp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 860px;
+}
+
+.exp-card {
+  background: var(--ink-2);
+  border: 1px solid var(--border-2);
+  border-radius: 14px;
+  padding: 2rem 2.2rem;
+  position: relative;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  overflow: hidden;
+}
+
+.exp-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(to bottom, var(--amber), transparent);
+  border-radius: 3px 0 0 3px;
+}
+
+.exp-card:hover {
+  border-color: rgba(245, 166, 35, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.exp-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.exp-title-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.exp-role {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--paper);
+}
+
+.exp-sep {
+  color: var(--slate);
+  font-size: 1rem;
+}
+
+.exp-company {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--amber);
+}
+
+.exp-location {
+  font-size: 0.88rem;
+  color: var(--slate);
+}
+
+.exp-period {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--slate);
+  background: var(--ink-3);
+  border: 1px solid var(--border-2);
+  border-radius: 20px;
+  padding: 4px 12px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  letter-spacing: 0.03em;
+}
+
+.exp-bullets {
+  list-style: none;
+  margin: 0 0 1.4rem 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.exp-bullets li {
+  font-size: 0.9rem;
+  color: var(--slate);
+  line-height: 1.75;
+  padding-left: 1.3rem;
+  position: relative;
+}
+
+.exp-bullets li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--amber);
+  font-size: 0.8rem;
+  top: 0.1rem;
+}
+
+.exp-tech-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.exp-tech-row span {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--amber);
+  background: var(--amber-dim);
+  border: 1px solid rgba(245, 166, 35, 0.15);
+  border-radius: 4px;
+  padding: 3px 10px;
+  letter-spacing: 0.04em;
 }
 
 /* ═══════════════════════════════════════════════════════════

@@ -1,15 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Gihan Benaragama — Software Engineer</title>
-  <meta name="description" content="Software Engineering undergraduate at SLIIT. MERN full-stack developer & QA automation specialist.">
+  <meta name="description"
+    content="Software Engineering undergraduate at SLIIT. MERN full-stack developer & QA automation specialist.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
   <!-- Cursor dot (desktop) -->
@@ -25,12 +30,17 @@
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Stack</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Work</a></li>
         <li><a href="#journey">Journey</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
       <a href="Gihan_Benaragama.pdf" download class="nav-cta">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
         Resume
       </a>
       <button class="burger" id="burger" aria-label="Toggle menu">
@@ -41,6 +51,7 @@
       <ul>
         <li><a href="#about" class="drawer-link">About</a></li>
         <li><a href="#skills" class="drawer-link">Stack</a></li>
+        <li><a href="#experience" class="drawer-link">Experience</a></li>
         <li><a href="#projects" class="drawer-link">Work</a></li>
         <li><a href="#journey" class="drawer-link">Journey</a></li>
         <li><a href="#contact" class="drawer-link">Contact</a></li>
@@ -67,23 +78,35 @@
             <span class="typed-text" id="typed-text"></span><span class="typed-cursor">|</span>
           </p>
           <p class="hero-bio">
-            Software Engineering undergraduate at SLIIT. I have a proven track record of shipping 10+ production-grade web applications using React and Node.js, specializing in RESTful API design, microservices, and automated E2E testing.
+            Software Engineering undergraduate at SLIIT. I have a proven track record of shipping 10+ production-grade
+            web applications using React and Node.js, specializing in RESTful API design, microservices, and automated
+            E2E testing.
           </p>
           <div class="hero-actions">
             <a href="#projects" class="btn-primary">View My Work</a>
             <a href="#contact" class="btn-ghost">Get in Touch</a>
           </div>
           <div class="hero-socials">
-            <a href="https://www.linkedin.com/in/gihan-benaragama/" target="_blank" aria-label="LinkedIn" class="social-link">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            <a href="https://www.linkedin.com/in/gihan-benaragama/" target="_blank" aria-label="LinkedIn"
+              class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path
+                  d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              </svg>
               LinkedIn
             </a>
             <a href="https://github.com/Gihan-Benaragama" target="_blank" aria-label="GitHub" class="social-link">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12" />
+              </svg>
               GitHub
             </a>
             <a href="https://dev.to/gihan_benaragama" target="_blank" class="social-link">
-              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M7.42 10.05c-.18-.16-.46-.23-.84-.23H6l.02 2.44.04 2.45.56-.02c.41 0 .63-.07.83-.26.24-.24.26-.36.26-2.2 0-1.91-.02-1.96-.29-2.18zM0 4.94v14.12h24V4.94H0zM8.56 15.3c-.44.58-1.06.77-2.53.77H4.71V8.53h1.4c1.67 0 2.16.18 2.6.9.27.43.29.6.32 2.57.05 2.23-.02 2.73-.47 3.3zm5.09-5.47h-2.47v1.77h1.52v1.28l-.72.04-.75.03v1.77l1.22.03 1.2.04v1.28h-1.6c-1.53 0-1.6-.01-1.87-.3l-.3-.28v-3.16c0-3.02.01-3.18.25-3.48.23-.31.25-.31 1.88-.31h1.64v1.29zm4.68 5.45c-.17.43-.64.79-1 .79-.18 0-.45-.15-.67-.39-.32-.32-.45-.63-.82-2.08l-.9-3.39-.45-1.67h.76c.4 0 .75.02.75.05 0 .06 1.16 4.54 1.26 4.83.04.15.32-.7.73-2.3l.66-2.52.74-.04c.4-.02.73 0 .73.04 0 .14-1.67 6.38-1.8 6.68z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+                <path
+                  d="M7.42 10.05c-.18-.16-.46-.23-.84-.23H6l.02 2.44.04 2.45.56-.02c.41 0 .63-.07.83-.26.24-.24.26-.36.26-2.2 0-1.91-.02-1.96-.29-2.18zM0 4.94v14.12h24V4.94H0zM8.56 15.3c-.44.58-1.06.77-2.53.77H4.71V8.53h1.4c1.67 0 2.16.18 2.6.9.27.43.29.6.32 2.57.05 2.23-.02 2.73-.47 3.3zm5.09-5.47h-2.47v1.77h1.52v1.28l-.72.04-.75.03v1.77l1.22.03 1.2.04v1.28h-1.6c-1.53 0-1.6-.01-1.87-.3l-.3-.28v-3.16c0-3.02.01-3.18.25-3.48.23-.31.25-.31 1.88-.31h1.64v1.29zm4.68 5.45c-.17.43-.64.79-1 .79-.18 0-.45-.15-.67-.39-.32-.32-.45-.63-.82-2.08l-.9-3.39-.45-1.67h.76c.4 0 .75.02.75.05 0 .06 1.16 4.54 1.26 4.83.04.15.32-.7.73-2.3l.66-2.52.74-.04c.4-.02.73 0 .73.04 0 .14-1.67 6.38-1.8 6.68z" />
+              </svg>
               Dev.to
             </a>
           </div>
@@ -94,7 +117,7 @@
             <div class="img-accent-bar"></div>
           </div>
           <div class="hero-stat-card stat-1">
-            <span class="stat-num">10+</span>
+            <span class="stat-num" id="stat-project-count" data-target="50">0+</span>
             <span class="stat-label">Projects Built</span>
           </div>
           <div class="hero-stat-card stat-2">
@@ -144,16 +167,28 @@
             <h2 class="section-h2">Who I Am</h2>
           </div>
           <div class="about-body-col">
-            <p class="about-lead">Software Engineering undergraduate at SLIIT (2023–Present) with a proven track record of shipping 10+ production-grade web applications using React and Node.js.</p>
-            <p class="about-text">I am highly proficient in Object-Oriented Programming (OOP), data structures, algorithms, RESTful API design, JWT/OAuth 2.0 authentication, microservices, CI/CD pipelines, and E2E testing with Playwright and Selenium WebDriver. Recognized for problem-solving, communication, and teamwork in collaborative group projects.</p>
-            <p class="about-text">Outside of software development, I'm a Karate-Do practitioner affiliated with WKF and the National Olympic Committee of Sri Lanka. The discipline of martial arts has sharpened my focus, perseverance, and attention to detail — traits I bring to every line of code I write.</p>
+            <p class="about-lead">Software Engineering undergraduate at SLIIT (2023–Present) with a proven track record
+              of shipping 10+ production-grade web applications using React and Node.js.</p>
+            <p class="about-text">I am highly proficient in Object-Oriented Programming (OOP), data structures,
+              algorithms, RESTful API design, JWT/OAuth 2.0 authentication, microservices, CI/CD pipelines, and E2E
+              testing with Playwright and Selenium WebDriver. Recognized for problem-solving, communication, and
+              teamwork in collaborative group projects.</p>
+            <p class="about-text">Outside of software development, I'm a Karate-Do practitioner affiliated with WKF and
+              the National Olympic Committee of Sri Lanka. The discipline of martial arts has sharpened my focus,
+              perseverance, and attention to detail — traits I bring to every line of code I write.</p>
             <div class="about-facts">
-              <div class="fact"><span class="fact-key">University</span><span class="fact-val">SLIIT, Sri Lanka</span></div>
-              <div class="fact"><span class="fact-key">Degree</span><span class="fact-val">B.Sc. (Hons) Software Engineering</span></div>
-              <div class="fact"><span class="fact-key">Status</span><span class="fact-val">Internship Candidate · 2026</span></div>
-              <div class="fact"><span class="fact-key">Location</span><span class="fact-val">Eheliyagoda, Sri Lanka</span></div>
-              <div class="fact"><span class="fact-key">Email</span><span class="fact-val"><a href="mailto:gihanbenaragama@gmail.com">gihanbenaragama@gmail.com</a></span></div>
-              <div class="fact"><span class="fact-key">Martial Arts</span><span class="fact-val">Karate-Do · SLKF / WKF</span></div>
+              <div class="fact"><span class="fact-key">University</span><span class="fact-val">SLIIT, Sri Lanka</span>
+              </div>
+              <div class="fact"><span class="fact-key">Degree</span><span class="fact-val">B.Sc. (Hons) Software
+                  Engineering</span></div>
+              <div class="fact"><span class="fact-key">Status</span><span class="fact-val">Internship Candidate ·
+                  2026</span></div>
+              <div class="fact"><span class="fact-key">Location</span><span class="fact-val">Eheliyagoda, Sri
+                  Lanka</span></div>
+              <div class="fact"><span class="fact-key">Email</span><span class="fact-val"><a
+                    href="mailto:gihanbenaragama@gmail.com">gihanbenaragama@gmail.com</a></span></div>
+              <div class="fact"><span class="fact-key">Martial Arts</span><span class="fact-val">Karate-Do · SLKF /
+                  WKF</span></div>
             </div>
           </div>
         </div>
@@ -254,6 +289,41 @@
       </div>
     </section>
 
+    </div>
+    </div>
+    </section>
+
+    <!-- ═══ EXPERIENCE ════════════════════════════════════ -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-label">Experience</div>
+        <h2 class="section-h2">Work Experience</h2>
+
+        <div class="exp-list">
+
+          <!-- Satasme Holdings -->
+          <article class="exp-card reveal-item">
+            <div class="exp-header">
+              <div class="exp-title-group">
+                <span class="exp-role">PHP Developer Intern</span>
+                <span class="exp-sep">·</span>
+                <span class="exp-company">Satasme Holdings (Pvt) Ltd</span>
+                <span class="exp-location">— Hanwella</span>
+              </div>
+              <span class="exp-period">April 2026 – October 2026</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Developed and maintained features for live client web applications using PHP and Laravel, applying MVC architecture, Eloquent ORM, migrations, Blade templating and Livewire/Alpine.js.</li>
+              <li>Integrated third-party APIs, including Stripe payments with card validation and a Gemini-powered AI chat widget on a swappable, interface-based backend.</li>
+              <li>Built data-driven modules with CRUD, form validation, file uploads, search, filtering, pagination and Chart.js reporting on MySQL.</li>
+              <li>Implemented booking workflows with live data revalidation and automated email and team notifications.</li>
+              <li>Debugged configuration, routing, CSP and deployment issues, and worked in an Agile team with daily stand-ups.</li>
+            </ul>
+            <div class="exp-tech-row">
+              <span>PHP</span><span>Laravel</span><span>Livewire</span><span>Alpine.js</span><span>MySQL</span><span>Stripe API</span><span>Gemini API</span><span>Chart.js</span><span>Blade</span><span>Agile</span>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
@@ -266,27 +336,78 @@
 
         <div class="projects-list">
 
-          <!-- 01 SkyCast -->
+          <!-- 01 Campus Lost & Found -->
           <article class="project-item" data-index="01">
             <div class="project-meta">
               <span class="project-index">01</span>
+              <span class="project-kind">Individual · Full-Stack</span>
+            </div>
+            <div class="project-main">
+              <div class="project-text">
+                <h3 class="project-title">Campus Lost &amp; Found — University Platform</h3>
+                <p class="project-desc">A full-stack lost-and-found platform for university students, with photo reports, an interactive campus map, automatic match suggestions, and a verified claim process where owners must answer private questions only the real owner would know. Built for trust.</p>
+                <ul class="project-highlights">
+                  <li>Verified claim flow: a state machine (pending → approved → completed) with 3 attempts per item, private proof photos, and an audit trail logging every step</li>
+                  <li>Pessimistic database locking so two reviewers can never approve different claims on the same item at once; smart matching scores posts on category, keywords, date and location, then notifies owners instantly over authenticated STOMP WebSockets after the database commit</li>
+                  <li>Secure by design: JWT access tokens with rotating refresh tokens, BCrypt, role-based access, file-signature upload checks; deployed with a multi-stage Docker image on Render with Neon PostgreSQL, Brevo email API, and GitHub Actions CI</li>
+                </ul>
+                <div class="project-tech-row">
+                  <span>Java 17</span><span>Spring Boot</span><span>Spring Security</span><span>JWT</span><span>PostgreSQL</span><span>WebSocket (STOMP)</span><span>React</span><span>Vite</span><span>Tailwind CSS</span><span>Leaflet</span><span>Docker</span><span>GitHub Actions</span>
+                </div>
+                <div class="project-links-row">
+                  <a href="https://github.com/Gihan-Benaragama/Lost-Found" target="_blank" class="proj-link-gh">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12" />
+                    </svg>
+                    Backend GitHub
+                  </a>
+                  <a href="https://github.com/Gihan-Benaragama/Lost-Found-Frontend" target="_blank" class="proj-link-gh">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12" />
+                    </svg>
+                    Frontend GitHub
+                  </a>
+                  <a href="https://lost-found-frontend-1eys.onrender.com" target="_blank" class="proj-link-live">Live Demo ↗</a>
+                </div>
+              </div>
+              <div class="project-img-col">
+                <div class="project-img-frame">
+                  <img src="images/lostfound.jpg" alt="Campus Lost &amp; Found Platform" loading="lazy">
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 SkyCast -->
+          <article class="project-item" data-index="02">
+            <div class="project-meta">
+              <span class="project-index">02</span>
               <span class="project-kind">Individual · Featured</span>
             </div>
             <div class="project-main">
               <div class="project-text">
                 <h3 class="project-title">SkyCast — Cinematic Weather Platform</h3>
-                <p class="project-desc">A cinematic real-time weather platform featuring a physics-based canvas rendering engine, live forecasts, and an interactive weather map with precipitation overlays.</p>
+                <p class="project-desc">A cinematic real-time weather platform featuring a physics-based canvas
+                  rendering engine, live forecasts, and an interactive weather map with precipitation overlays.</p>
                 <ul class="project-highlights">
-                  <li>Engineered a custom HTML5 Canvas rendering engine delivering physics-based rain, volumetric clouds, and branching lightning at a sustained 60 fps with no animation libraries</li>
-                  <li>Retrieved live conditions, 5-day forecasts, and AQI for 10+ cities via Promise.all parallel requests to the OpenWeatherMap REST API and deployed the app to Vercel with automatic CI/CD on every GitHub push</li>
-                  <li>Authored a useWeatherForDate hook unifying live, forecast, and historical data, and configured a state machine to switch 5+ background animations based on real weather conditions</li>
+                  <li>Engineered a custom HTML5 Canvas rendering engine delivering physics-based rain, volumetric
+                    clouds, and branching lightning at a sustained 60 fps with no animation libraries</li>
+                  <li>Retrieved live conditions, 5-day forecasts, and AQI for 10+ cities via Promise.all parallel
+                    requests to the OpenWeatherMap REST API and deployed the app to Vercel with automatic CI/CD on every
+                    GitHub push</li>
+                  <li>Authored a useWeatherForDate hook unifying live, forecast, and historical data, and configured a
+                    state machine to switch 5+ background animations based on real weather conditions</li>
                 </ul>
                 <div class="project-tech-row">
-                  <span>React</span><span>Vite</span><span>HTML5 Canvas</span><span>Recharts</span><span>OpenWeatherMap REST API</span><span>Axios</span><span>Vercel</span>
+                  <span>React</span><span>Vite</span><span>HTML5 Canvas</span><span>Recharts</span><span>OpenWeatherMap
+                    REST API</span><span>Axios</span><span>Vercel</span>
                 </div>
                 <div class="project-links-row">
                   <a href="https://github.com/Gihan-Benaragama/WeatherSkyCast" target="_blank" class="proj-link-gh">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12"/></svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12" />
+                    </svg>
                     GitHub
                   </a>
                   <a href="https://lnkd.in/g_dpz5Ka" target="_blank" class="proj-link-live">Live Demo ↗</a>
@@ -300,27 +421,34 @@
             </div>
           </article>
 
-          <!-- 02 Online Fitness Store -->
-          <article class="project-item" data-index="02">
+          <!-- 03 Online Fitness Store -->
+          <article class="project-item" data-index="03">
             <div class="project-meta">
-              <span class="project-index">02</span>
+              <span class="project-index">03</span>
               <span class="project-kind">Individual · E-Commerce</span>
             </div>
             <div class="project-main project-main--reverse">
               <div class="project-text">
                 <h3 class="project-title">Online Fitness Store</h3>
-                <p class="project-desc">A full-featured e-commerce platform with 50+ fitness products, JWT authentication, and checkout workflows built for cross-device consistency.</p>
+                <p class="project-desc">A full-featured e-commerce platform with 50+ fitness products, JWT
+                  authentication, and checkout workflows built for cross-device consistency.</p>
                 <ul class="project-highlights">
-                  <li>Launched an e-commerce platform with 50+ products, 8 RESTful API endpoints, and a full JWT-secured checkout workflow, recording zero critical bugs at launch</li>
-                  <li>Enforced Role-Based Access Control (RBAC) on all admin routes; unauthorized requests were rejected with HTTP 401 before reaching any controller logic</li>
-                  <li>Tested layouts across 4 viewport breakpoints (320 px, 768 px, 1024 px, 1440 px) and achieved consistent rendering across mobile, tablet, and desktop screens</li>
+                  <li>Launched an e-commerce platform with 50+ products, 8 RESTful API endpoints, and a full JWT-secured
+                    checkout workflow, recording zero critical bugs at launch</li>
+                  <li>Enforced Role-Based Access Control (RBAC) on all admin routes; unauthorized requests were rejected
+                    with HTTP 401 before reaching any controller logic</li>
+                  <li>Tested layouts across 4 viewport breakpoints (320 px, 768 px, 1024 px, 1440 px) and achieved
+                    consistent rendering across mobile, tablet, and desktop screens</li>
                 </ul>
                 <div class="project-tech-row">
                   <span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>JWT</span><span>Vercel</span>
                 </div>
                 <div class="project-links-row">
                   <a href="https://github.com/Gihan-Benaragama/Fitness-store" target="_blank" class="proj-link-gh">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12"/></svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12" />
+                    </svg>
                     GitHub
                   </a>
                   <a href="https://lnkd.in/dY-3Jy5W" target="_blank" class="proj-link-live">Live Demo ↗</a>
@@ -334,26 +462,32 @@
             </div>
           </article>
 
-          <!-- 03 Computer Equipment Online Shop -->
-          <article class="project-item" data-index="03">
+          <!-- 04 Computer Equipment Online Shop -->
+          <article class="project-item" data-index="04">
             <div class="project-meta">
-              <span class="project-index">03</span>
+              <span class="project-index">04</span>
               <span class="project-kind">Individual · E-Commerce</span>
             </div>
             <div class="project-main">
               <div class="project-text">
                 <h3 class="project-title">Computer Equipment Online Shop</h3>
-                <p class="project-desc">A complete e-commerce application — product catalog, cart management, order history, and JWT session handling.</p>
+                <p class="project-desc">A complete e-commerce application — product catalog, cart management, order
+                  history, and JWT session handling.</p>
                 <ul class="project-highlights">
-                  <li>Delivered a complete e-commerce application — product catalog, cart management, order history, and JWT session handling — from first commit to production within 6 weeks</li>
-                  <li>Configured a Vercel CI/CD pipeline that automated build-and-deploy on each GitHub merge, cutting the average release cycle to under 2 minutes</li>
+                  <li>Delivered a complete e-commerce application — product catalog, cart management, order history, and
+                    JWT session handling — from first commit to production within 6 weeks</li>
+                  <li>Configured a Vercel CI/CD pipeline that automated build-and-deploy on each GitHub merge, cutting
+                    the average release cycle to under 2 minutes</li>
                 </ul>
                 <div class="project-tech-row">
                   <span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>JWT</span><span>Vercel</span>
                 </div>
                 <div class="project-links-row">
                   <a href="https://github.com/Gihan-Benaragama/techstock" target="_blank" class="proj-link-gh">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12"/></svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12" />
+                    </svg>
                     GitHub
                   </a>
                 </div>
@@ -366,27 +500,37 @@
             </div>
           </article>
 
-          <!-- 04 Expenses Tracker -->
-          <article class="project-item" data-index="04">
+          <!-- 05 Expenses Tracker -->
+          <article class="project-item" data-index="05">
             <div class="project-meta">
-              <span class="project-index">04</span>
+              <span class="project-index">05</span>
               <span class="project-kind">Individual · Featured</span>
             </div>
             <div class="project-main project-main--reverse">
               <div class="project-text">
                 <h3 class="project-title">Expenses Tracker — Financial Dashboard</h3>
-                <p class="project-desc">A full-stack personal finance dashboard with Google OAuth 2.0, JWT session management, and 6 interactive financial charts for spending trends.</p>
+                <p class="project-desc">A full-stack personal finance dashboard with Google OAuth 2.0, JWT session
+                  management, and 6 interactive financial charts for spending trends.</p>
                 <ul class="project-highlights">
-                  <li>Integrated Google OAuth 2.0 and JWT for stateless, password-free authentication, eliminating server-side credential-storage risk entirely</li>
-                  <li>Abstracted all CRUD, filtering, and aggregation logic into a useExpenses custom hook, which reduced component complexity by approximately 40% and allowed each component to be unit-tested in isolation</li>
-                  <li>Produced 6 interactive Recharts panels (area, line, bar, pie) served by a REST API on Render built with Express, MongoDB, and Mongoose in a strict 3-layer MVC architecture</li>
+                  <li>Integrated Google OAuth 2.0 and JWT for stateless, password-free authentication, eliminating
+                    server-side credential-storage risk entirely</li>
+                  <li>Abstracted all CRUD, filtering, and aggregation logic into a useExpenses custom hook, which
+                    reduced component complexity by approximately 40% and allowed each component to be unit-tested in
+                    isolation</li>
+                  <li>Produced 6 interactive Recharts panels (area, line, bar, pie) served by a REST API on Render built
+                    with Express, MongoDB, and Mongoose in a strict 3-layer MVC architecture</li>
                 </ul>
                 <div class="project-tech-row">
-                  <span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Google OAuth 2.0</span><span>Recharts</span><span>Render</span>
+                  <span>React</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Google OAuth
+                    2.0</span><span>Recharts</span><span>Render</span>
                 </div>
                 <div class="project-links-row">
-                  <a href="https://github.com/Gihan-Benaragama/syntecxhub-expenses_tracker" target="_blank" class="proj-link-gh">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12"/></svg>
+                  <a href="https://github.com/Gihan-Benaragama/syntecxhub-expenses_tracker" target="_blank"
+                    class="proj-link-gh">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12" />
+                    </svg>
                     GitHub
                   </a>
                   <a href="https://lnkd.in/g_dpz5Ka" target="_blank" class="proj-link-live">Live Demo ↗</a>
@@ -400,26 +544,33 @@
             </div>
           </article>
 
-          <!-- 05 CareLink -->
-          <article class="project-item" data-index="05">
+          <!-- 06 CareLink -->
+          <article class="project-item" data-index="06">
             <div class="project-meta">
-              <span class="project-index">05</span>
+              <span class="project-index">06</span>
               <span class="project-kind">Group · Microservices</span>
             </div>
             <div class="project-main">
               <div class="project-text">
                 <h3 class="project-title">CareLink — Healthcare Platform</h3>
-                <p class="project-desc">Scalable healthcare management platform built on a microservices architecture. Designed for secure patient record management with role-based access control across multiple user tiers.</p>
+                <p class="project-desc">Scalable healthcare management platform built on a microservices architecture.
+                  Designed for secure patient record management with role-based access control across multiple user
+                  tiers.</p>
                 <ul class="project-highlights">
-                  <li>Architected a JWT authentication service with RBAC supporting Admin, Doctor, and Patient roles, delivering 10+ RESTful API endpoints across 3 loosely coupled microservices</li>
-                  <li>Coordinated API contracts across services through shared Postman collections and weekly team reviews; the team completed all milestones within a 10-week sprint</li>
+                  <li>Architected a JWT authentication service with RBAC supporting Admin, Doctor, and Patient roles,
+                    delivering 10+ RESTful API endpoints across 3 loosely coupled microservices</li>
+                  <li>Coordinated API contracts across services through shared Postman collections and weekly team
+                    reviews; the team completed all milestones within a 10-week sprint</li>
                 </ul>
                 <div class="project-tech-row">
                   <span>Node.js</span><span>Express.js</span><span>React</span><span>MongoDB</span><span>JWT</span><span>Microservices</span>
                 </div>
                 <div class="project-links-row">
                   <a href="https://github.com/NethsaraShyamika/CareLink" target="_blank" class="proj-link-gh">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12"/></svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12" />
+                    </svg>
                     GitHub
                   </a>
                 </div>
@@ -432,26 +583,35 @@
             </div>
           </article>
 
-          <!-- 06 Hospital Management System -->
-          <article class="project-item" data-index="06">
+          <!-- 07 Hospital Management System -->
+          <article class="project-item" data-index="07">
             <div class="project-meta">
-              <span class="project-index">06</span>
+              <span class="project-index">07</span>
               <span class="project-kind">Group · Full-Stack</span>
             </div>
             <div class="project-main project-main--reverse">
               <div class="project-text">
                 <h3 class="project-title">Hospital Management System</h3>
-                <p class="project-desc">Comprehensive hospital operations platform for patient records, appointment scheduling, and staff coordination across multiple departments — centralised and responsive.</p>
+                <p class="project-desc">Comprehensive hospital operations platform for patient records, appointment
+                  scheduling, and staff coordination across multiple departments — centralised and responsive.</p>
                 <ul class="project-highlights">
-                  <li>Built an appointment-management module with full CRUD operations, real-time status updates, and server-side validation across 3 hospital departments; wired 5+ React views to typed REST API responses</li>
-                  <li>Managed task assignments for a 5-member team using a shared Kanban board, applying object-oriented design principles to keep all modules decoupled; shipped on schedule within 8 weeks</li>
+                  <li>Built an appointment-management module with full CRUD operations, real-time status updates, and
+                    server-side validation across 3 hospital departments; wired 5+ React views to typed REST API
+                    responses</li>
+                  <li>Managed task assignments for a 5-member team using a shared Kanban board, applying object-oriented
+                    design principles to keep all modules decoupled; shipped on schedule within 8 weeks</li>
                 </ul>
                 <div class="project-tech-row">
-                  <span>React</span><span>Vite</span><span>Tailwind CSS</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>JWT</span>
+                  <span>React</span><span>Vite</span><span>Tailwind
+                    CSS</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>JWT</span>
                 </div>
                 <div class="project-links-row">
-                  <a href="https://github.com/shashenAmalka/Hospital-Management-System" target="_blank" class="proj-link-gh">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12"/></svg>
+                  <a href="https://github.com/shashenAmalka/Hospital-Management-System" target="_blank"
+                    class="proj-link-gh">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12" />
+                    </svg>
                     GitHub
                   </a>
                 </div>
@@ -464,26 +624,34 @@
             </div>
           </article>
 
-          <!-- 07 AquaShield -->
-          <article class="project-item" data-index="07">
+          <!-- 08 AquaShield -->
+          <article class="project-item" data-index="08">
             <div class="project-meta">
-              <span class="project-index">07</span>
+              <span class="project-index">08</span>
               <span class="project-kind">Group · Eco-Tech</span>
             </div>
             <div class="project-main">
               <div class="project-text">
                 <h3 class="project-title">AquaShield — Illegal Fishing Reporter</h3>
-                <p class="project-desc">Environmental monitoring platform empowering communities to report illegal fishing and track aquatic species across regions. Includes a species management admin panel and real-time identification tools.</p>
+                <p class="project-desc">Environmental monitoring platform empowering communities to report illegal
+                  fishing and track aquatic species across regions. Includes a species management admin panel and
+                  real-time identification tools.</p>
                 <ul class="project-highlights">
-                  <li>Shipped a public reporting platform for illegal-fishing incidents, including a Species Management admin panel covering 20+ aquatic-species records with full CRUD and integrity validation</li>
-                  <li>Collaborated with 3 teammates across frontend, backend, and database layers, coordinating through daily stand-ups and maintaining clear module boundaries to minimize integration conflicts</li>
+                  <li>Shipped a public reporting platform for illegal-fishing incidents, including a Species Management
+                    admin panel covering 20+ aquatic-species records with full CRUD and integrity validation</li>
+                  <li>Collaborated with 3 teammates across frontend, backend, and database layers, coordinating through
+                    daily stand-ups and maintaining clear module boundaries to minimize integration conflicts</li>
                 </ul>
                 <div class="project-tech-row">
-                  <span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>React</span><span>Tailwind CSS</span>
+                  <span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>React</span><span>Tailwind
+                    CSS</span>
                 </div>
                 <div class="project-links-row">
                   <a href="https://github.com/NethsaraShyamika/AquaShield" target="_blank" class="proj-link-gh">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12"/></svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.82-.26.82-.58 0-.28-.01-1.04-.01-2.04-3.34.72-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.5 1 .1-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22 0 1.61-.01 2.9-.01 3.29 0 .32.21.69.82.57C20.57 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12" />
+                    </svg>
                     GitHub
                   </a>
                 </div>
@@ -530,6 +698,33 @@
               <h3>Higher Diploma in Information Technology</h3>
               <h4>Sri Lanka Institute of Information Technology</h4>
               <p>Core software engineering foundation — scripting and database skills.</p>
+            </div>
+          </div>
+
+          <div class="tl-item reveal-item">
+            <div class="tl-left">
+              <div class="tl-year">2026</div>
+              <div class="tl-badge badge-cert">Certification</div>
+            </div>
+            <div class="tl-dot"></div>
+            <div class="tl-right">
+              <h3>Next.js App Router Fundamentals</h3>
+              <h4>Vercel</h4>
+              <p>Server components, App Router architecture, layouts, loading states and data fetching patterns in Next.js.</p>
+            </div>
+          </div>
+
+
+          <div class="tl-item reveal-item">
+            <div class="tl-left">
+              <div class="tl-year">2026</div>
+              <div class="tl-badge badge-cert">Certification</div>
+            </div>
+            <div class="tl-dot"></div>
+            <div class="tl-right">
+              <h3>Spring Boot Full Stack Development</h3>
+              <h4>Spring Boot Academy</h4>
+              <p>REST APIs, Spring Security, JPA/Hibernate, and full-stack integration with React on a Spring Boot backend.</p>
             </div>
           </div>
 
@@ -617,7 +812,8 @@
             <div class="ref-title">Assistant Planning Manager</div>
             <p class="ref-org">Crystal Martin Sri Lanka</p>
             <a href="tel:+94767440590" class="ref-link">
-              <span class="cline-icon" style="width: 28px; height: 28px; border-radius: 6px; font-size: 0.85rem;">✆</span>
+              <span class="cline-icon"
+                style="width: 28px; height: 28px; border-radius: 6px; font-size: 0.85rem;">✆</span>
               <span>+94 76 744 0590</span>
             </a>
           </div>
@@ -632,7 +828,8 @@
         <div class="contact-layout">
           <div class="contact-left">
             <h2 class="section-h2">Let's Work<br>Together</h2>
-            <p class="contact-sub">Open to full-stack and QA internship roles in Sri Lanka or remote. Reach out directly or use the form.</p>
+            <p class="contact-sub">Open to full-stack and QA internship roles in Sri Lanka or remote. Reach out directly
+              or use the form.</p>
             <div class="contact-direct">
               <a href="mailto:gihanbenaragama@gmail.com" class="contact-line">
                 <span class="cline-icon">✉</span>
@@ -693,4 +890,25 @@
 
   <script src="script.js"></script>
 </body>
+
+</html>
+
+</main>
+
+<!-- ═══ FOOTER ═══════════════════════════════════════ -->
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-logo"><span class="logo-bracket">{</span>GB<span class="logo-bracket">}</span></div>
+    <p class="footer-copy">© 2026 Gihan Benaragama · Eheliyagoda, Sri Lanka 🇱🇰</p>
+    <div class="footer-socials">
+      <a href="https://www.linkedin.com/in/gihan-benaragama/" target="_blank">LinkedIn</a>
+      <a href="https://github.com/Gihan-Benaragama" target="_blank">GitHub</a>
+      <a href="https://dev.to/gihan_benaragama" target="_blank">Dev.to</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+
 </html>
